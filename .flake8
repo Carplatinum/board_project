@@ -1,0 +1,19 @@
+[flake8]
+# Исключаемые файлы и папки
+exclude =
+    .git,
+    __pycache__,
+    venv,
+    env,
+    .env,
+    migrations,
+    static,
+    media
+
+# Максимальная длина строки
+max-line-length = 120
+
+# Максимальная сложность кода (McCabe complexity)
+max-complexity = 10
+
+

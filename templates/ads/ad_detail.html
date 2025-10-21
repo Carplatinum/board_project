@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block title %}{{ ad.title }}{% endblock %}
+{% block content %}
+<h1>{{ ad.title }}</h1>
+<p>{{ ad.description }}</p>
+<p>Автор: {{ ad.author.username }}</p>
+<a href="{% url 'ads:ad_list' %}">Назад к списку</a>
+{% endblock %}
